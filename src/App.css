@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background: #3f51b5;
+  color: white;
+  padding: 16px;
+  font-size: 20px;
+}
+
+.container {
+  padding: 20px;
+  max-width: 500px;
+}
+
+.trip-type {
+  margin-bottom: 15px;
+}
+
+.trip-type label {
+  margin-right: 20px;
+}
+
+select,
+input[type="text"],
+input[type="date"] {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.book-flight {
+  background: #ccc;
+  color: #666;
+  padding: 12px;
+  border: none;
+  width: 200px;
+  cursor: pointer;
+}
+
+.book-flight:enabled {
+  background: #3f51b5;
+  color: white;
+}
+
+button {
+  background: #3f51b5;
+  color: white;
+  padding: 12px 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
